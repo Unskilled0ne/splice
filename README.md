@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `splice` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # splice
 
 **CR/LF rejected in HTTP header values — response splitting / header injection proven blocked both ways in CI.**
